@@ -1,0 +1,46 @@
+// Example 03: Control Flow
+// Demonstrates:
+// - If, else if, and else statements
+// - While loops
+// - Break and Continue statements
+
+print("--- Example 03: Control Flow ---");
+
+// --- If-Else Statements ---
+let number = 42;
+print("Checking the number 42:");
+if (number > 100) {
+    print("  - It's a large number.");
+} else if (number > 20) {
+    print("  - It's greater than 20.");
+} else {
+    print("  - It's a small number.");
+}
+
+// --- While Loop ---
+print("Counting up to 5 with a while loop:");
+let i = 1;
+while (i <= 5) {
+    print(i);
+    i = i + 1;
+}
+
+// --- Break and Continue ---
+print("Looping 1 to 10, but skipping 3 and breaking at 8:");
+let j = 0;
+while (j < 10) {
+    j = j + 1;
+
+    if (j == 3) {
+        print("  (skipped 3)");
+        continue; // Skip the rest of this iteration
+    }
+
+    if (j == 8) {
+        print("  (breaking at 8)");
+        break; // Exit the loop entirely
+    }
+    
+    print(j);
+}
+

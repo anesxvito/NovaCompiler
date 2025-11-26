@@ -1,0 +1,30 @@
+// Example 10: JIT vs. VM Performance Benchmark
+// Demonstrates:
+// - A computationally-intensive task designed to highlight the JIT compiler's speed.
+//
+// How to use:
+// 1. Run with the default VM:
+//    time ./bin/nova examples/9_jit_vs_vm_benchmark.nova
+//
+// 2. Run with the JIT backend:
+//    time ./bin/nova --jit examples/9_jit_vs_vm_benchmark.nova
+//
+// 3. Compare the 'real' time outputs. The JIT version should be significantly faster.
+
+print("--- Example 10: JIT vs. VM Performance Benchmark ---");
+print("Calculating the sum of numbers from 1 to 20,000,000...");
+
+let limit = 20000000;
+let i = 1;
+let sum = 0;
+
+while (i <= limit) {
+    sum = sum + i;
+    i = i + 1;
+}
+
+print("Calculation complete. Final sum:");
+//The purpose is to demonstrate the speed of the loop.
+// The final value is less important than the time taken.
+print(sum);
+

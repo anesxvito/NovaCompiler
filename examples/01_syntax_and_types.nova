@@ -1,0 +1,48 @@
+// Example 01: Syntax, Types, and Variables
+// Demonstrates:
+// - Variable declaration with 'let'
+// - Constant declaration with 'const'
+// - Primitive types: int, float, bool, string
+// - Type inference
+
+print("Example 01: Syntax, Types, and Variables");
+
+//Integers and Floats
+
+let an_integer: int = 100;
+let a_float: float = 3.14;
+print("This is an integer:");
+print(an_integer);
+print("This is a float:");
+print(a_float);
+
+//Type Inference
+
+let inferred_integer = 200; // Type 'int' is inferred
+let inferred_float = an_integer + a_float; // Result is inferred as 'float'
+print("This is an inferred float (100 + 3.14):");
+print(inferred_float);
+
+//Constants
+
+const PI: float = 3.14159;
+print("A constant value for PI:");
+print(PI);
+
+
+//Booleans
+let is_this_a_compiler: bool = true;
+print("Is this a compiler?");
+if (is_this_a_compiler) {
+    print("-Yes, it is!");
+} else {
+    print("-No, not yet.");
+}
+
+//Strings 
+let greeting: string = "Hello from Compiler!";
+let audience = "Hope I will work";
+let full_greeting = greeting + " " + audience; // String concatenation
+print(full_greeting);
+
+

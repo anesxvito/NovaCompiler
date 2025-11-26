@@ -1,0 +1,49 @@
+// Example 02: Operators
+// Demonstrates:
+// - Arithmetic operators: +, -, *, /, %
+// - Comparison operators: ==, !=, <, >, <=, >=
+// - Logical operators: &&, ||, !
+
+print("--- Example 02: Operators ---");
+
+// --- Arithmetic Operators ---
+let a = 10;
+let b = 4;
+print("Arithmetic with a=10, b=4");
+print("a + b =");
+print(a + b);
+print("a - b =");
+print(a - b);
+print("a * b =");
+print(a * b);
+print("a / b (integer division) =");
+print(a / b);
+print("a % b (modulo) =");
+print(a % b);
+
+// --- Comparison Operators ---
+let x = 5;
+let y = 5;
+let z = 6;
+print("Comparisons with x=5, y=5, z=6");
+print("x == y:");
+print(x == y); // true
+print("x != z:");
+print(x != z); // true
+print("x < z:");
+print(x < z);  // true
+print("z >= y:");
+print(z >= y); // true
+
+// --- Logical Operators ---
+let is_sunny = true;
+let has_coffee = false;
+print("Logical Operators:");
+print("is_sunny && has_coffee (AND):");
+print(is_sunny && has_coffee); // false
+print("is_sunny || has_coffee (OR):");
+print(is_sunny || has_coffee);  // true
+print("!has_coffee (NOT):");
+print(!has_coffee); // true
+
+

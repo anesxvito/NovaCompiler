@@ -1,0 +1,23 @@
+// Example 06: Pattern Matching
+// Demonstrates:
+// - The 'match' expression for conditional logic
+// - Matching against literal values
+// - The wildcard '_' for a default case
+
+print("--- Example 06: Pattern Matching ---");
+
+fn describe_number(n: int) {
+    print("Describing the number:");
+    print(n);
+    match n {
+        1 => { print("  - It's one!"); },
+        2 => { print("  - It's two!"); },
+        3 => { print("  - It's three!"); },
+        _ => { print("  - It's some other number."); } // Default case
+    };
+}
+
+describe_number(2);
+describe_number(7);
+describe_number(1);
+

@@ -1,0 +1,39 @@
+// Example 05: First-Class Functions
+// Demonstrates:
+// - Assigning functions to variables
+// - Passing functions as arguments (higher-order functions)
+
+print("--- Example 05: First-Class Functions ---");
+
+// --- Assigning a function to a variable ---
+let multiply = fn(a: int, b: int) -> int {
+    return a * b;
+};
+
+// Call the function through the variable
+let result = multiply(7, 6);
+print("7 * 6 =");
+print(result);
+
+// --- Higher-Order Functions ---
+// A function that takes another function as an argument
+fn apply_operation(x: int, y: int, operation: fn(int, int) -> int) -> int {
+    print("(Applying operation...)");
+    return operation(x, y);
+}
+
+// Create a simple addition function to pass
+let add = fn(a: int, b: int) -> int {
+    return a + b;
+};
+
+// Pass the 'add' function as an argument
+let sum_result = apply_operation(10, 5, add);
+print("Result of passing 'add' to apply_operation(10, 5):");
+print(sum_result);
+
+// Pass the 'multiply' function as an argument
+let product_result = apply_operation(10, 5, multiply);
+print("Result of passing 'multiply' to apply_operation(10, 5):");
+print(product_result);
+

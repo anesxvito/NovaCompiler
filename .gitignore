@@ -1,0 +1,33 @@
+# Build artifacts
+build/
+bin/
+
+# Compiled outputs
+*.o
+*.out
+*.exe
+
+# Generated files from examples
+examples/*.c
+examples/*.js
+examples/*.py
+examples/*.ll
+examples/*.wat
+examples/*.wasm
+examples/hello
+examples/factorial
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup

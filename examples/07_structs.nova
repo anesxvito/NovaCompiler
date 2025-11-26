@@ -1,0 +1,36 @@
+// Example 07: Structs
+// Demonstrates:
+// - Struct definition
+// - Struct instantiation (creation)
+// - Field access and assignment
+
+print("--- Example 07: Structs ---");
+
+// Define a 'Person' struct
+struct Person {
+    name: string,
+    age: int,
+    is_student: bool
+}
+
+// Instantiate the struct
+let p = Person {
+    name: "Alex",
+    age: 21,
+    is_student: true
+};
+
+print("Person's name:");
+print(p.name);
+print("Person's age:");
+print(p.age);
+
+if (p.is_student) {
+    print("This person is a student.");
+}
+
+// Modify a field
+p.age = p.age + 1;
+print("The person is now one year older. New age:");
+print(p.age);
+

@@ -1,0 +1,40 @@
+// Example 08: Arrays
+// Demonstrates:
+// - Array literal creation
+// - Accessing elements by index
+// - Modifying elements by index
+// - Built-in methods: .push(), .pop(), .length()
+
+print("--- Example 08: Arrays ---");
+
+let my_array = [10, 20, 30, 40];
+
+print("The second element of the array is:");
+print(my_array[1]); // Expected: 20
+
+// Modify an element
+my_array[1] = 25;
+print("The second element is now:");
+print(my_array[1]); // Expected: 25
+
+// --- Built-in Methods ---
+
+// .length()
+print("The length of the array is:");
+print(my_array.length());
+
+// .push()
+print("Pushing 50 onto the array...");
+my_array.push(50);
+print("The new length is:");
+print(my_array.length());
+print("The last element is now:");
+print(my_array[4]);
+
+// .pop()
+print("Popping an element from the array...");
+let popped_value = my_array.pop();
+print("The popped value is:");
+print(popped_value);
+print("The new length is:");
+print(my_array.length());
